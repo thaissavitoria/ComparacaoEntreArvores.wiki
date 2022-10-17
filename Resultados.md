@@ -1,0 +1,10 @@
+<div align="center">
+
+| Comando                |  Função                                                                                           |                     
+| -----------------------| ------------------------------------------------------------------------------------------------- |
+|  `make clean`          | Apaga a última compilação realizada contida na pasta build                                        |
+|  `make`                | Executa a compilação do programa utilizando o gcc, e o resultado vai para a pasta build           |
+|  `make run`            | Executa o programa da pasta build após a realização da compilação                                 |
+|  `make m`              | Executa o make e o make run.                                                                      |
+|  `make r`              | Executa make clean, make e make run        .                                                      |
+</div>
