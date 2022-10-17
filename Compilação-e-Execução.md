@@ -2,6 +2,8 @@
 O algoritmo disponibilizado possui um arquivo Makefile que realiza todo o procedimento de compilação e execução. Para tanto, temos as seguintes diretrizes de execução:
 </div>
 
+<p></p>
+
 <div align="center">
 
 | Comando                |  Função                                                                                           |                     
