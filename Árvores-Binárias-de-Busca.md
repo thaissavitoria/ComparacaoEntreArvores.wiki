@@ -29,6 +29,9 @@ Uma árvore binária de busca é uma árvore que possui elementos menores que a 
 - Largura: imprime por níveis, da raiz para baixo. Utiliza uma fila de apoio.
 
 Exemplo:
-<div align="center">
-<img src="imgs/teoria/caminhamento.jpg" width=500px>
-  </div>
+
+ <div align="center">
+
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/teoria/caminhamento.jpg" width=600px>
+
+</div>
