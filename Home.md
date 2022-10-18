@@ -1,3 +1,7 @@
+![Linguagem](https://img.shields.io/badge/Linguagem-C%2B%2B-blue)
+![ISO](https://img.shields.io/badge/ISO-Linux-blueviolet)
+[![requirement](https://img.shields.io/badge/IDE-Visual%20Studio%20Code-informational)](https://code.visualstudio.com/docs/?dv=linux64_deb)
+
 # Problema Proposto
 <div align="justify"> O algoritmo tem o objetivo de comparar as estruturas de árvores binárias, rubro-negras e AVL, observando seu comportamento sob diferentes volumes de dados. Para tanto, elaborar arquivos que contenham 500 , 5000 , 50.000 , 500.000 entradas numéricas do tipo ponto flutuante. Para tanto, tentar evitar repetições de valores em grande escala para que possamos ter uma estrutura profunda. Considerar produzir os menores a partir dos maiores volumes de forma randômica. Feito a isso, vamos testar os seguintes processos:
 
