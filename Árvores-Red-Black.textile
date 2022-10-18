@@ -1,0 +1,5 @@
+<div align="justify">
+As árvores vermelho e preta, bem como a AVL, são modelos que se enquadram no grupo de estruturas de árvores balanceadas. Elas contém, além da variável para representar o conteúdo do nó, os ponteiros para os filhos direitos e esquerdos, como as outras ávores, elas tem um ponteiro para o pai e um bit para representar a cor (vermelho ou preto).
+
+Ao restringir suas inserções e remoções pela coloração de seus nós, a árvore vermelho e preta garante que nenhum de seus caminhos terá comprimento maior que duas vezes (2x) o comprimento de qualquer outro caminho existente na árvore. Esse fator faz com que esse modelo de estrutura seja aproximadamente balanceada.
+</div>
