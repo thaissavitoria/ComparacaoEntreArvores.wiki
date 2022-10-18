@@ -1,0 +1,11 @@
+- **iostream:** declara objetos que controlam a leitura e a gravação nos fluxos padrão.
+- **random:** define instalações para a geração aleatória de números, permitindo a criação de números aleatórios distribuídos uniformemente.
+- **iomanip:**  define vários manipuladores que usam um único argumento cada, no nosso algoritmo, usou-se o `setw` e `setprecision`, para definir o número de casas decimais de um número a serem exibidas.
+- **time.h e chrono:** usadas para mensurar o tempo de execução das funções.
+- **fstream:** define várias classes que suportam operações de iostreams em sequências armazenadas em arquivos externos.
+- **string:** define o modelo de classe de contêiner `basic_string` e vários modelos de suporte.
+- **vector:** define o vector de modelo de classe de contêiner e vários modelos de suporte.
+- **sstream:**  Define vários modelos de classe que suportam operações iostreams em sequências armazenadas em um objeto de matriz alocado. Ajuda nas conversões de números para strings e vice-versa.
+- **algorithm:** define as funções de modelo de contêiner da Biblioteca Padrão C++ que executam algoritmos como sorts e buscas binárias.
+- **map:** define os tipos map e multimap de modelos de classe de contêiner e seus modelos de suporte.
+- **unordered_map:** define os tipos unordered_map e unordered_multimap de modelos de classe de contêiner e seus modelos de suporte.
