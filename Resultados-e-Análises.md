@@ -1,7 +1,7 @@
 A configuração da CPU onde o programa foi executado se encontram abaixo:
 
   <div align="center">
-<img src="imgs/resultados/configpc.png" width=600px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/resultados/configpc.png" width=600px>
   </div>
 
 O arquivo de consulta possuía 5825 nós do arquivo de 500 mil entradas, se compararmos em questão percentual, temos aproximadamente 1,2 % do arquivo de entradas no arquivo de consultas.
@@ -21,7 +21,7 @@ Nessas condicões, os tempos de **inserção** para cada quantidade de entrada d
 Essa tabela nos gera o seguinte gráfico:
 
   <div align="center">
-<img src="imgs/resultados/inser.jpg" width=600px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/resultados/inser.jpg" width=600px>
   </div>
 
 A grande diferença de inserção na árvore binária de 500 entradas para as outras se deve ao fato de que ela foi a primeira a ser executada após a compilação, então é compreensível o atraso. Ademais, os outros tempos estão em acordo com o esperado. O da AVL é o maior pois ela tem baixa tolerância a árvores desbalanceadas, o que a faz aplicar mais rotações ao processo de inserção e remoção. O tempo de inserção do map também está alto devido ao processo de ordenação que ele realiza.
@@ -46,11 +46,11 @@ Já o vector, como era esperado, apresentou um enorme tempo de remoção e busca
 Nesse caso, como houve uma enorme diferença entre o tempo de pesquisa do vector na estrutura de 500 mil entrada em comparação com as outras estruturas, separamos a análise em dois gráficos, para que a visualização não seja comprometida. O primeiro gráfico, não inclui os tempos do vector e o segundo inclui.
 
   <div align="center">
-<img src="imgs/resultados/grafrem1.jpg" width=600px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/resultados/buscaerem.jpg" width=600px>
   </div>
   
 <div align="center">
-<img src="imgs/resultados/grafrem2.jpg" width=600px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/resultados/buscaeremcomvector.jpg" width=600px>
   </div>
 
 Então, vimos que, com exceção do vector, as outras estruturas podem ser consideradas quase que igualmente boas para o desenvolvimento do problema. O map e unordered map seriam mais fáceis de serem aplicados por terem funções já prontas e mostrarem bom tempo de inserção, pesquisa e remoção, mas nada impediria de usar as estruturas em árvore.
