@@ -1,5 +1,3 @@
-## Árvores Binárias de Busca
-
 Uma árvore binária de busca é uma árvore que possui elementos menores que a raiz armazenados na sub-árvore da esquerda e elementos maiores que a raiz na sub-árvores da direita.
 
 #### Na inserção:
