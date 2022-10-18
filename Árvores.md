@@ -7,3 +7,9 @@ A estrutura de dados Árvore é uma estrutura que usa ponteiros para representar
 A estruturas de dados Árvore não é linear, ou seja, os elementos que as compõem não estão armazenados de forma sequencial e também não estão todos encadeados como em uma lista.
 
 Em uma estrutura de dados Árvore cada elemento armazena um tipo de dado e ponteiros para o elemento à esquerda e à direita, o que permite a inserção dos valores na árvore de forma recursiva.
+
+ <div align="center">
+
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/teoria/arv.jpg" width=400px>
+
+</div>
