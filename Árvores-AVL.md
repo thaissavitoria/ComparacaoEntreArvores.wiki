@@ -14,7 +14,7 @@ Por questões de eficiência, o valor obtido do balanceamento, para cada nível 
 Exemplo de um árvore AVL:
 
 <div align="center">
-<img src="imgs/teoria/avl.jpg" width=500px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/teoria/avl.jpg" width=500px>
  </div>
 
 ### Rotações
@@ -31,13 +31,13 @@ As rotações acontecem quando a árvore está desbalanceada e elas podem ser de
 Exemplo de rotação simples à direita:
 
 <div align="center">
-<img src="imgs/teoria/simdir.jpg" width=500px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/teoria/simdir.jpg" width=500px>
   </div>
 
 Exemplo de rotação dupla à esquerda:
 
 <div align="center">
-<img src="imgs/teoria/dupesq.jpg" width=500px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/teoria/dupesq.jpg" width=500px>
   </div>
 
 ### Inserção e remoção:
