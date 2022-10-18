@@ -13,7 +13,7 @@ O unordered map, como o próprio nome indica, é um map onde o elemento não é 
 
 A estrutura de ambos pode ser melhor vizualidade na imagem abaixo:
 <div align="center">
-<img src="imgs/teoria/map.jpg" width=500px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/teoria/map.jpg" width=500px>
   </div>
 
 Quando comparamos o map e unordered map obtemos as seguintes conclusões:
