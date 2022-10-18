@@ -1,4 +1,4 @@
-<!--ts-->
+
    * [Problema Proposto](https://github.com/thaissavitoria/ComparacaoEntreArvores/wiki)
    * [Árvores](https://github.com/thaissavitoria/ComparacaoEntreArvores/wiki/%C3%81rvores)
       * [Árvores Binárias de Busca](https://github.com/thaissavitoria/ComparacaoEntreArvores/wiki/%C3%81rvores-Bin%C3%A1rias-de-Busca)
@@ -12,4 +12,3 @@
    * [Bibliotecas](https://github.com/thaissavitoria/ComparacaoEntreArvores/wiki/Bibliotecas)
    * [Compilação e Execução](https://github.com/thaissavitoria/ComparacaoEntreArvores/wiki/Compila%C3%A7%C3%A3o-e-Execu%C3%A7%C3%A3o)
    * [Contato](https://github.com/thaissavitoria/ComparacaoEntreArvores/wiki/Contato# )
-<!--te-->
