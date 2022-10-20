@@ -11,10 +11,10 @@ Nessas condicões, os tempos de **inserção** para cada quantidade de entrada d
 
 |                 |    Binária      | AVL     |  Red Black    |   Map    | Unordered Map   | Vector        |
 | ----------------|-----------------| --------|---------------|----------|-----------------|---------------|
-|  500            |   31 ms         | 1 ms    |   0 ms        |    1 ms  |   74 ms         |     1 ms      |
+|  500            |   31 ms         | 1 ms    |   0 ms        |    1 ms  |    1 ms         |     1 ms      |
 |  5000           |   5 ms          | 6 ms    |   5 ms        |   8 ms   |    7 ms         |    12 ms      |
-|  50000          |   76 ms         | 101 ms  |   68 ms       |  115 ms  |   82 ms         |   131 ms      |
-|  500000         |   962 ms        | 940 ms  |   666 ms      |  994 ms  |   555 ms        |   1149 ms     |
+|  50000          |   76 ms         | 101 ms  |   68 ms       |  115 ms  |   92 ms         |   131 ms      |
+|  500000         |   962 ms        | 940 ms  |   666 ms      |  994 ms  |   633 ms        |   1149 ms     |
 
 </div>
 
