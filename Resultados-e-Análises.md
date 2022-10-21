@@ -38,6 +38,9 @@ Os tempos de busca para cada quantidade de entrada de dados(500, 5 mil, 50 mil e
 |  50000          |   19 ms         |  13 ms  |    12 ms      |  20 ms   |    10 ms        |  23 ms                 |
 
 </div>
+ <div align="center">
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/resultados/pesq.jpg" width=600px>
+  </div>
 
 Os tempos de pesquisa foram parecidos, a implementação do vector com o set ajudou na diminuição do tempo de execução da pesquisa no vector. Na primeira tentativa de implementação desse projeto, onde usou-se o vector com ajuda do binary_search e do sort, a pesquisa de 500 mil dados estava com um tempo bem maior se comparado as outras estruturas, algo em torno de 50 segundos. A decisão pelo set foi após detectar que o vector insere valores repetidos, e as outras estruturas não, então, para que a comparação fosse justa, tentou-se procurar um meio do vector não inserir valores repetidos, o set foi a solução escolhida.
 
@@ -59,7 +62,7 @@ Os tempos de busca + remoção, que foram coletados juntos porque para remover a
 Os tempos de busca e remoção foram parecidos também para todas, inclusive, em concordância com as informações supracitadas, parecidos com o tempo de suas pesquisas também. A disposição de tempos nos gera o seguinte gráfico:
 
  <div align="center">
-<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/resultados/buscaerem.jpg" width=600px>
+<img src="https://github.com/thaissavitoria/ComparacaoEntreArvores/blob/main/imgs/resultados/pesqeremo.jpg" width=600px>
   </div>
 
 Analisando quais fatores agiram sobre o custo de tempo de execução, percebe-se que a disposição dos dados do arquivo gerado aleatoriamente permitiu um bom desempenho das estruturas no geral, a porcentagem de números que deveriam ser removidos também ajudam no baixo tempo de pesquisa e remoção. Para um trabalho futuro, vale avaliar o comportamento das estruturas quando se precisa pesquisar mais.  
